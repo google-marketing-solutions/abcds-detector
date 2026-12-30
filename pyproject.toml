@@ -12,7 +12,7 @@ dependencies = [
     "google-cloud-bigquery==3.46.1",
     "google-api-python-client==2.201.0",
     "pandas==3.0.6",
-    "pyarrow==25.0.1",
+    "pyarrow==26.0.1",
     "pyopenssl==26.4.0",
 ]
 
